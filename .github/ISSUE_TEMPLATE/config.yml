@@ -1,0 +1,2 @@
+# Allow other issue types (decisions, questions) outside the standard templates.
+blank_issues_enabled: true
