@@ -1,0 +1,80 @@
+{
+  "bundled_inputs": [
+    {
+      "path": "designs/baseline-design-v0.1.1.md",
+      "sha256": "67decd2f71174bf9e0ec4db2aef9046c61ae9a8b56133228345629ac3e9ca3b6"
+    },
+    {
+      "path": "designs/extended-design-v0.2.md",
+      "sha256": "2033b412a7733cb7824e17c4eeb9edd01dde24555f3bf2259369819deae9e012"
+    },
+    {
+      "path": "missions/B1-1.pdf",
+      "sha256": "d5033cd62b21056b16cc816541dccde68ed010c7da69d3d435ed59d08c5bfe34"
+    },
+    {
+      "path": "missions/B1-2.pdf",
+      "sha256": "079e90ee7fb8a4fd926a5b37b89fa46e99b3d2a3a4c89c7c1c57c1539f9dba20"
+    },
+    {
+      "path": "missions/B2-1.pdf",
+      "sha256": "e64c29b2ec820a70eca29a0b03f4f0f824146187ad2627e56fde1b81390a28c1"
+    },
+    {
+      "path": "missions/B2-2.pdf",
+      "sha256": "b89b722e0bef4e79ed201c72a2a04e025d80a17410360d66122aed72988e59fe"
+    },
+    {
+      "path": "missions/B3-1.pdf",
+      "sha256": "b4344d151212ae05421e94d01174a4a5014ce0bc86f723bdf40977b35f871635"
+    },
+    {
+      "path": "missions/B3-2.pdf",
+      "sha256": "afd9bf4bb35d60a52b8f8b8f325f592cce3af7c6407187ce2a29c80c9990570a"
+    },
+    {
+      "path": "missions/B4-1.pdf",
+      "sha256": "e174a01cce454f91b343837c51c8d7398f10a3ee4299eb097763e70b94726dc0"
+    },
+    {
+      "path": "missions/B4-2.pdf",
+      "sha256": "59a96a69b7a1ad5b218c3ada7b3a28268195c1eb31793391bdd47bdbc4c5b717"
+    },
+    {
+      "path": "missions/B5-1.pdf",
+      "sha256": "facd8c4d7e6789b427d5d632cdb93ef40b8c014d4b15dbe65acd81ac367d80e9"
+    },
+    {
+      "path": "missions/B5-2.pdf",
+      "sha256": "233aa356dd034961a27d95d2172256aa67d05179da5a0cf47280c8eef2fe3a75"
+    },
+    {
+      "path": "missions/B6-1.pdf",
+      "sha256": "0809ea1f2c12a2e6e347857b9ef98bc996f2e2931cb0d7381367a916ad637201"
+    },
+    {
+      "path": "missions/B6-2.pdf",
+      "sha256": "4ddf60d6936a71fb56a397442e5b6647f6781bebaffda15cf61bb08742760b9c"
+    },
+    {
+      "path": "missions/B6-3.pdf",
+      "sha256": "b9c084e47feda13645c8c5a64d4c20c59c690c59fb5d6e582d89f70c24218725"
+    },
+    {
+      "path": "missions/B7-1.pdf",
+      "sha256": "cda2d3621f0eda880040c00057cf4f1528343e2700bf65333a91c19bc149d076"
+    }
+  ],
+  "external_icon_decks": [
+    {
+      "filename": "AWS-Architecture-Icons-Deck_For-Dark-BG_07312025.pptx",
+      "sha256": "4e79bfab3fdcf51f8cc246ae3861f601a3d1c950576036bbaf6a11e4a9f1f3aa",
+      "included": false
+    },
+    {
+      "filename": "AWS-Architecture-Icons-Deck_For-Light-BG_07312025.pptx",
+      "sha256": "127f9d08a44a4c212418b81456858c3366737d701bd844629017e07e1a057346",
+      "included": false
+    }
+  ]
+}
