@@ -178,3 +178,4 @@ flowchart LR
 - [Organization 및 Repository 전략](docs/09-repository-strategy.md), [v1.5 개정 이력](agent/handoff/20261224-004655-organization-repository-architecture.md).
 - [브랜드 정체성·확정 로고](docs/10-brand-identity.md), [Lumen Mentis Organization](https://github.com/lumen-mentis) (사용자 제공 주소 및 초대 발송 보고, 2026-12-24; 원격 상태 미검증).
 # documentation
+# documentation
