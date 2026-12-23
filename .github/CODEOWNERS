@@ -1,0 +1,16 @@
+# Lumen Mentis — documentation
+# Inactive bootstrap template: no active ownership rules yet.
+# After the team confirms role-to-account mapping and write access,
+# replace the commented examples with approved users/teams.
+# See docs/05-collaboration.md (CODEOWNERS proposal).
+#
+# /docs/                  @OWNER_OR_TEAM
+# /docs/api-contracts/    @CONTRACT_OWNER
+# /agent/                 @GUIDE_OWNER
+# /.agents/               @GUIDE_OWNER
+# /.claude/               @GUIDE_OWNER
+# /.github/               @REPOSITORY_OWNER
+# /.gitignore             @REPOSITORY_OWNER
+#
+# CODEOWNERS requests review; branch protection/rulesets enforce approval.
+# Do not enable required code-owner review until real owners are assigned.
